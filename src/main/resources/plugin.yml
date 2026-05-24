@@ -1,0 +1,24 @@
+name: Slotban
+version: 26.1.x
+main: com.slotban.plugin.SlotbanPlugin
+api-version: '26.1'
+description: Slotban - Lifesteal with inventory slots
+authors: [TechnoWizard3113]
+
+commands:
+  slots:
+    description: Manage your inventory slots
+    usage: /slots [withdraw|status]
+    aliases: [slot]
+  slotsadmin:
+    description: Admin slot management
+    usage: /slotsadmin <player> [lock|unlock|unlockall|reset|givetoken|status]
+    permission: slotban.admin
+
+permissions:
+  slotban.admin:
+    description: Full admin access
+    default: op
+  slotban.play:
+    description: Can participate in lifesteal slots
+    default: true

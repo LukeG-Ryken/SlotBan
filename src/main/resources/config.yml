@@ -1,0 +1,27 @@
+prefix: "&8[&cSlotban&8] &r"
+
+# Slots locked by default for new players
+# 0-8 = hotbar, 9-35 = main inventory, 40 = offhand
+# Armor (36-39) can NEVER be locked. Crafting is never touched.
+default-locked-slots: [9,10,11,12,13,14,15,16,17,23,24,25,26,40]
+
+# Ban settings
+# When a player reaches 0 open slots they are temp-banned
+# ban-duration: how long in seconds (0 = permanent)
+ban-duration: 0
+
+messages:
+  slot-locked:        "&cSlot &e{slot} &chas been locked."
+  slot-unlocked:      "&aSlot &e{slot} &ahas been unlocked."
+  no-lockable-slots:  "&cYou have no unlocked slots left to lose!"
+  no-locked-slots:    "&cYou have no locked slots to unlock!"
+  cannot-interact:    "&cThat slot is locked!"
+  token-given:        "&aGave &e{amount} &aslot token(s) to &e{player}&a."
+  admin-modified:     "&eModified slots for &a{player}&e."
+  player-not-found:   "&cPlayer not found."
+  no-permission:      "&cNo permission."
+  withdrew-choose:    "&aChoose a slot to sacrifice for a token."
+  redeemed-choose:    "&aChoose which locked slot to unlock."
+  open-slots:         "&7You now have &a{open} &7open slots."
+  banned:             "&cYou have been banned from Slotban: 0 slots remaining."
+  unbanned:           "&aYou have been unbanned and given &e{slots} &aslot(s)."
